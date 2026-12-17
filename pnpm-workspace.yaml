@@ -1,3 +1,6 @@
 packages:
   - 'hono-cloudflare-worker'
   - 'quick-auth'
+
+overrides:
+  "vite@>=8 <8.3.7": "~8.3.8"
